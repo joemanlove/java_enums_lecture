@@ -39,6 +39,15 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Enums!");
 
+
+        // Using an enhanced for loop to print out all the options a traffic light can have
+        System.out.println("States of the Light");
+        for(TrafficLight tl : TrafficLight.values()){
+            System.out.println(tl);
+        }
+
+
+        System.out.println("Start Simulation of Traffic Light Progression");
         // create a green traffic light
         TrafficLight tl = TrafficLight.Green;
 
@@ -49,6 +58,8 @@ public class Main {
             // move to the next light in the sequence
             tl = tl.next();
         }
+
+
 
     }
 }
